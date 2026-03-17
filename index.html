@@ -1,0 +1,373 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f96706",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">garage_home</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight uppercase">Top Garage Door <span class="text-primary">Repair</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#contact">Contact</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#reviews">Reviews</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#about">About</a>
+</nav>
+<div class="flex items-center">
+<a href="tel:+15623869115" class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg font-bold text-sm transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">call</span>
+                    (562) 386-9115
+                </a>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[870px] flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/60 to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="Modern glass panel garage door on a luxury orange county home" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAU-rHX0GUGuph6IiVJhU2C8n32jhdIF_3_-kQSIU1ig7QWS9qRGWomsT1wRatagHudTfIRtDpsengVqDXHkWKfKKSYyigXgRNST1Ae_H1i5qC924pZKURjX5qjiWBzzrIgV9nqHBE-uq6YxLF3pC2Z1FOqrkZdkk6lzUMvU7RTgmBhcjqNQDM1o6M7M7iXyTi0drxtfP2VtXNgRKo5ofF46VMW_FjSktpiwbMaPgcKduv5fiZwWwkm82jIHlRJ2wkTWvHNtEw3Rw"/>
+</div>
+<div class="max-w-7xl mx-auto px-6 lg:px-10 z-20 w-full">
+<div class="max-w-2xl">
+<span class="inline-block bg-primary/20 text-primary border border-primary/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+                    Orange County's Trusted Experts
+                </span>
+<h1 class="text-5xl md:text-7xl font-bold leading-[1.1] mb-6 tracking-tight">
+                    Top-Rated Garage Door Repair in <span class="text-primary">Tustin &amp; OC</span>
+</h1>
+<p class="text-lg md:text-xl text-slate-300 mb-10 max-w-lg leading-relaxed">
+                    Professional installation, maintenance, and emergency repair services for your home. Same-day service available.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="tel:+15623869115" class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all shadow-lg shadow-primary/20 text-center">
+                        Get a Free Estimate
+                    </a>
+<a href="#services" class="border-2 border-slate-500 hover:border-primary hover:text-primary text-white px-8 py-4 rounded-lg font-bold text-lg transition-all text-center">
+                        View Services
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Reputation Bar -->
+<div class="bg-primary text-white py-6">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-wrap justify-center md:justify-around gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">bolt</span>
+<span class="text-xl font-bold uppercase tracking-tight leading-none">Same-Day Service</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">stars</span>
+<span class="text-xl font-bold uppercase tracking-tight leading-none">5-Star Yelp / 169 Reviews</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">schedule</span>
+<span class="text-xl font-bold uppercase tracking-tight leading-none">Open 7 Days a Week</span>
+</div>
+</div>
+</div>
+<!-- Services Section -->
+<section class="py-24 px-6 lg:px-10 max-w-7xl mx-auto" id="services">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4 tracking-tight uppercase">Our Specialized <span class="text-primary">Services</span></h2>
+<div class="h-1 w-20 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="group bg-slate-800/40 border border-slate-700/50 rounded-xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of broken garage door spring replacement" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5xuQIJQnnLwoEXk89EwohvqTn9U1xGDLdd-NoJjA4QcrJ9F5GuNbI49Kl0WZ6xyyHqp_NCCp5aYQ1I9R6GGfqFh2shhlZEr8Bb8_aRySUjxRUjVV1qhTRYCh1pqAoF8JocJZQO_4bkrWFuuJUkCmWS4bOtJRit1aNo0mahiT5RxUPP06KqGdahwN4SrOd4mPfgbwQdezF4lyHnElpsFi_YunEV_5LPLATT4HmOPZH4miOegrFijTRnjGb-IrGYVEi6UnvQdsyX38"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">build</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Spring Replacement</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Fast and safe repair for broken torsion and extension springs to get your door moving again.</p>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group bg-slate-800/40 border border-slate-700/50 rounded-xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Smart garage door opener motor unit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEJd-1A0wHghmELm_rGIXJO2ULrTvxspL5Hi2XblPPWbIQwsu6tCgPIAQzbmVFo3Jx3wEhT8NhweQKs8Q4J7TTptXyQ06Tp55uTlMQZtFQ0YKHWYZf1bNjyfNup1NoyJGqOV8DDwo-AROb4vaDPNwfLSXbrT4VEkZB0zTWUUblsVFfHSJqTFXnrPjQc_VfA0Kz1WNtHOb6nqnOj6Hy6cMC80CS8wYb1Xkkmd6zFIV0-gzlzVawkGU5zAfqGbBWj5kN0ydYzH7XFwU"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">settings_remote</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Opener Repair</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Expert motor diagnosis and opener fixes for all major brands including LiftMaster and Chamberlain.</p>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group bg-slate-800/40 border border-slate-700/50 rounded-xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern dark wood garage door installation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcafKuF6eY8c8mBGm9P_hEo_PN3zVm2Lu8Niu-Lz74TMqk1GVFY0EXjcpFmJu9gpD4o4K72gxXt0SFIjdoETKg6oph6H0DL72zChYR7rtyGYbj8NvVzHJ8m0f8EGinYT2KJTLyFtkgjDkNVI1vX1PACQ22l8SFjFzAnrfpJm5QoANJ6fUp1MyhVNj-Wwb4hafD2rWahsb2fNXUNOOmRkYGmPvxOIO_8eh87QajnC6YZZdGnBMnfzEb-HngZBFrMVY55k9jLDkGte4"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">door_front</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Full Door Installation</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Enhance your curb appeal with our wide selection of modern, traditional, and custom garage doors.</p>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="group bg-slate-800/40 border border-slate-700/50 rounded-xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Garage door rollers and metal tracks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQfKbj5m8bLBIyQvoT17ETbma-h5g8tlo_SLCyafVfspwmSF6-Urb3RhLUaHHpP0as00bTgL1HeUfRtHl-D8I4Naif2PcppMdXW6D9d4DPh1iyuV84Y12OwPKrXsxIPbMEwgVXEEe9zMeumwRBOvlOSMfv0w744wK_3W70duD7hIFDFcHMJU5y3QsrtnqZ1RLhJYaH9H_5TGEul221o72awGCuFYgCFMbZkbkcIB1JNE_ryboD9QtJ2oGPY9h5UkqRcS9dmeSEbHg"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">rebase_edit</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Off-Track Repair</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Safety first—we'll get your door back on track and realigned to prevent further damage or injury.</p>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="group bg-slate-800/40 border border-slate-700/50 rounded-xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Technician performing maintenance on garage door" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7NqVjLiQqimEawWfhVpvxidW0jhyyR66GNYGDrFLFwEfPl4jHJAAq3JdRnWgw_UikEkx6MY48wnmyRB9w1W205yu9ao14AbYC0M7P7Y4RPcad-M146YbBBNpRbUxuGC6s5g7QBiSARBXg4aUtWQ_fBZ0E0MkcZQZkgTx2YMj01Yo7snY1Chm6HquZZJtw4wz8uUBZ5Ijn6wSEL9H7CXcy7CoC8qWP63-WkOXyDGaJzj_tnHCBDw26MCSteDePGfM3O7DyOFyKDfY"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">engineering</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Tune-Up &amp; Maintenance</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Keep your door running smoothly with our comprehensive safety inspection and lubrication service.</p>
+</div>
+</div>
+<!-- Service 6 -->
+<div class="group bg-slate-800/40 border border-slate-700/50 rounded-xl overflow-hidden hover:border-primary/50 transition-all">
+<div class="h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="House garage illuminated at night for emergency service" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWdwUFenjIkS9fc8r90KnlNcTx9AlN7KK7Ct_uKpC6rvCI0kytiTOBRTWPG3Qhxb-ZEdm_MZd88SctJ2ZU_VXiMmcVGAjgHMlpVjjb6F3nfl4DRvMCTMe5Oa6VhgQ2aGEweduMrhUv13m5h0rBOL-4bqVjGvAZVXt6T-xk0ECZgepBDUBmC_p__bU1M1Tsy78z78xtRB7oOIpGQjQ1nrnWffRL5Y4LkthoXf5Um_00zx7xZJS6stagMiQmQssWwqZbmsmZHMh1FKI"/>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">emergency_home</span>
+</div>
+<h3 class="text-xl font-bold mb-2">24/7 Emergency Service</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Stuck in or out? Our technicians are available around the clock to solve your urgent garage door issues.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section -->
+<section class="bg-primary/10 py-24" id="about">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1">
+<h2 class="text-4xl font-bold mb-6 uppercase leading-tight">Your Local <span class="text-primary">OC Experts</span> Available 24/7</h2>
+<p class="text-slate-400 mb-8 text-lg">We understand that a broken garage door is more than an inconvenience—it's a security risk. That's why we focus on fast response times and high-quality workmanship for all Tustin and Orange County residents.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-semibold">Owner-operated by Liran — personally involved in every job</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-semibold">Same-day service with free estimates</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-semibold">Transparent pricing — no unnecessary upsells</span>
+</li>
+</ul>
+</div>
+<div class="flex-1 w-full aspect-video rounded-xl overflow-hidden border-4 border-slate-800 shadow-2xl relative">
+<img class="w-full h-full object-cover" data-alt="Service technician smiling in front of professional van" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWRDlrVHA_O_MFYxvcdDODExyTK1lQ1b0ZmVtPl_VbVc0KUQ4q0f-MCEsbil-86wLOTT15l8pWsG6_drfPxpeJyEk4-4S9YRDd3b9jmQnlDz9NIBKtC_OAQ_uJ19h8CyMuqr8EPToW9zvcCqecs0Z0hxA7zLGt8pQrHVZRQjggtwSpTeW0iWaM6eWEmZ4U958AMi0Iek_UWFrleoxDQXAxn11zs1HJcglfAFvtYI9n_3YEOOIXeSkjlDGPtYE2047__TsNb4CLUaI"/>
+<div class="absolute bottom-4 left-4 bg-primary text-white p-4 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">verified</span>
+<div>
+<p class="text-xs uppercase font-bold">Yelp Reviews</p>
+<p class="text-xl font-bold">169 Reviews</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 px-6 lg:px-10 max-w-7xl mx-auto" id="reviews">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4 uppercase">What Our <span class="text-primary">Customers Say</span></h2>
+<div class="h-1 w-20 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-slate-800/20 p-8 rounded-xl border border-slate-700">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-slate-300 mb-6 leading-relaxed">"From start to finish, Liran made replacing my garage motor a smooth and straightforward process. He was able to come quickly for a free estimate, provided a reasonable quote, and replaced the garage motor within 2 hours."</p>
+<div class="font-bold">— Silvia M.</div>
+</div>
+<div class="bg-slate-800/20 p-8 rounded-xl border border-slate-700">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-slate-300 mb-6 leading-relaxed">"Fast and professional. Liran was able to accommodate my after work hours. He was on time for the quote appointment. The quote he provided was so reasonable that I ended up hiring him on the spot."</p>
+<div class="font-bold">— Drake K.</div>
+</div>
+<div class="bg-slate-800/20 p-8 rounded-xl border border-slate-700">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="italic text-slate-300 mb-6 leading-relaxed">"We had damage to the track and I called this company and they came out same day within a couple hours and gave a free estimate and immediate repair to at least close the garage door."</p>
+<div class="font-bold">— Angie K.</div>
+</div>
+</div>
+</section>
+<!-- Contact Form Section -->
+<section class="py-24 bg-slate-900" id="contact">
+<div class="max-w-5xl mx-auto px-6">
+<div class="bg-background-dark border border-slate-700 rounded-2xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+<div class="p-10 md:w-2/5 bg-primary flex flex-col justify-center text-white">
+<h2 class="text-3xl font-bold mb-6 uppercase">Schedule Your Service</h2>
+<p class="mb-8 opacity-90">Fill out the form and our technician will contact you shortly to confirm your appointment.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined">call</span>
+<a href="tel:+15623869115" class="font-bold hover:underline">(562) 386-9115</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined">mail</span>
+<a href="mailto:topgaragedoor10@gmail.com" class="font-bold hover:underline">topgaragedoor10@gmail.com</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined">location_on</span>
+<span>Serving all of Orange County, CA</span>
+</div>
+</div>
+</div>
+<div class="p-10 md:w-3/5">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Full Name</label>
+<input class="w-full bg-slate-800/50 border-slate-700 rounded-lg py-3 px-4 focus:ring-primary focus:border-primary text-white" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Phone Number</label>
+<input class="w-full bg-slate-800/50 border-slate-700 rounded-lg py-3 px-4 focus:ring-primary focus:border-primary text-white" placeholder="(555) 000-0000" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Service Needed</label>
+<select class="w-full bg-slate-800/50 border-slate-700 rounded-lg py-3 px-4 focus:ring-primary focus:border-primary text-white">
+<option>Repair Service</option>
+<option>New Door Installation</option>
+<option>Maintenance Checkup</option>
+<option>Emergency Help</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-400">Message (Optional)</label>
+<textarea class="w-full bg-slate-800/50 border-slate-700 rounded-lg py-3 px-4 focus:ring-primary focus:border-primary text-white" placeholder="How can we help?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg transition-all shadow-lg shadow-primary/20 uppercase tracking-widest" type="submit">
+                            Request My Free Estimate
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-slate-800 pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<div class="bg-primary p-2 rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">garage_home</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight uppercase">Top Garage Door <span class="text-primary">Repair</span></h2>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6">Professional garage door repair, installation, and emergency services for homes across Orange County. Owner-operated quality you can trust.</p>
+</div>
+<div>
+<h3 class="font-bold text-white mb-6 uppercase tracking-wider">Service Areas</h3>
+<ul class="space-y-3 text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#">Tustin</a></li>
+<li><a class="hover:text-primary" href="#">Irvine</a></li>
+<li><a class="hover:text-primary" href="#">Santa Ana</a></li>
+<li><a class="hover:text-primary" href="#">Orange</a></li>
+<li><a class="hover:text-primary" href="#">Costa Mesa</a></li>
+<li><a class="hover:text-primary" href="#">Huntington Beach</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-bold text-white mb-6 uppercase tracking-wider">Quick Links</h3>
+<ul class="space-y-3 text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#services">Services</a></li>
+<li><a class="hover:text-primary" href="#about">About Us</a></li>
+<li><a class="hover:text-primary" href="#reviews">Customer Reviews</a></li>
+<li><a class="hover:text-primary" href="#contact">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-bold text-white mb-6 uppercase tracking-wider">Contact Info</h3>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">phone_in_talk</span>
+<div>
+<a href="tel:+15623869115" class="text-white font-bold hover:text-primary">(562) 386-9115</a>
+<p class="text-xs uppercase">Available 7AM–11PM / Emergency 24/7</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+<a href="mailto:topgaragedoor10@gmail.com" class="hover:text-primary">topgaragedoor10@gmail.com</a>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">pin_drop</span>
+<p>Tustin, Orange County, CA</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-xs uppercase tracking-widest font-bold">
+<p>&copy; 2026 Top Garage Door Repair. All rights reserved.</p>
+<span>Powered by <a href="https://etitechnology.com" class="text-primary hover:underline">ETI Technology</a></span>
+</div>
+</div>
+</footer>
+</body></html>
